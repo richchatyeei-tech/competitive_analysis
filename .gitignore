@@ -1,0 +1,9 @@
+.env
+node_modules/
+logs/
+data/
+data/logs/
+data/providers/**/raw/
+data/providers/**/clean/
+data/providers/**/diff/
+data/reports/

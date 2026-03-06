@@ -1,0 +1,16 @@
+provider: aliyun
+host: https://help.aliyun.com
+overview_url: https://help.aliyun.com/zh/ocr/developer-reference/api-ocr-api-2021-07-07-overview
+included_level2_groups:
+  - OCR统一识别
+  - 通用文字识别
+  - 个人证照识别
+  - 票据凭证识别
+  - 企业资质识别
+  - 车辆物流识别
+  - 教育场景识别
+  - 小语种文字识别
+  - 医疗场景识别
+  - 票证核验
+section_doc_urls:
+  - https://help.aliyun.com/zh/ocr/developer-reference/api-ocr-api-2021-07-07-overview

@@ -1,0 +1,21 @@
+provider: tencent
+host: https://cloud.tencent.com
+overview_url: https://cloud.tencent.com/document/product/866/33515
+included_level2_groups:
+  - 通用文字识别相关接口
+  - 卡证文字识别相关接口
+  - 票据单据识别相关接口
+  - 汽车相关识别相关接口
+  - 文档智能相关接口
+section_doc_urls:
+  - https://cloud.tencent.com/document/product/866/17603
+  - https://cloud.tencent.com/document/product/866/33514
+  - https://cloud.tencent.com/document/product/866/33515
+  - https://cloud.tencent.com/document/product/866/33516
+  - https://cloud.tencent.com/document/product/866/33517
+  - https://cloud.tencent.com/document/product/866/33518
+  - https://cloud.tencent.com/document/product/866/33519
+  - https://cloud.tencent.com/document/product/866/33520
+  - https://cloud.tencent.com/document/product/866/33521
+  - https://cloud.tencent.com/document/product/866/33522
+  - https://cloud.tencent.com/document/product/866/100256
